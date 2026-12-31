@@ -22,7 +22,7 @@ I also built a custom Shopify store for [EQ Lounge](https://eq-lounge.vercel.app
 
 <picture><source media="(max-width: 1011px)" srcset="assets/drawers-phone.svg"><img src="assets/drawers.svg" width="100%" alt="A wall of small drawers, one for each day of the last year. The days with work on GitHub are open and lit, and the visitor of the hall walks past them."></picture>
 
-An open drawer is a day I worked on GitHub. Most of my repositories are private, so many days do not show here. The wall is redrawn every night.
+An open drawer is a day I worked on GitHub. Work in private repositories counts too, but what it was stays in the drawer. The wall is redrawn every night.
 
 ## Tools I use
 
