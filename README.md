@@ -16,7 +16,7 @@ My portfolio is a 3D hall. You walk in, pull open a drawer and find a project in
 
 <p align="center"><a href="https://iolandino.it"><img src="assets/stands/iolandino.svg" width="50%" align="top" alt="Iolandino, online. A website of photographs, stories and reflections."></a><a href="https://fshbarbershop.it"><img src="assets/stands/fsh.svg" width="50%" align="top" alt="FSH Barber Shop, online. A website for a barber shop in Latina, Italy."></a></p>
 
-I also built a custom Shopify store for [EQ Lounge](https://eq-lounge.vercel.app), which is no longer online. Sergio and I made [Minù](https://minu-site-sigma.vercel.app) and [Sherasade](https://sherasade-latina.vercel.app) as SitoLab; neither was published. All three links open previews.
+I also built a custom Shopify store for [EQ Lounge](https://eq-lounge.vercel.app), which is no longer online, and a website for [Asmara Lab](https://asmara-lab.vercel.app), a music, photo and podcast studio in Milan, which was never published. Sergio and I made [Minù](https://minu-site-sigma.vercel.app) and [Sherasade](https://sherasade-latina.vercel.app) as SitoLab; neither was published. All four links open previews.
 
 ## A drawer for every day
 
