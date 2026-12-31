@@ -1,72 +1,35 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="LUCXX00 — Apps, Developer Tools and Web Platforms" width="100%" />
+<p align="center"><a href="https://lucxx00.github.io/en/"><picture><source media="(prefers-reduced-motion: no-preference) and (max-width: 1011px)" srcset="assets/hall-phone.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="assets/hall.webp"><img src="assets/hall-still.webp" width="100%" alt="The hall of LUCXX00: the name in tall letters on a wall of drawers, a stand for each project, and a visitor who walks up to one and pulls it open."></picture></a></p>
 
-  <p><img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3300&amp;pause=900&amp;color=70DDE5&amp;center=true&amp;vCenter=true&amp;width=690&amp;lines=Mobile+apps+%E2%80%A2+Web+platforms+%E2%80%A2+Developer+tools;From+idea+to+production." /></p>
+# Hi, I'm Luca.
 
-  <h3>Hey, I'm Lucxx00 👋</h3>
-  <p>I design and build mobile apps, web platforms, and performance-focused developer tools.<br/>
-  I care about clean interfaces, reliable architecture, and turning ideas into working software.</p>
+I build digital products, software and experiences. I'm 19 and I study computer science. The rest I teach myself by making things.
 
-  <a href="https://github.com/Lucxx00"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-@Lucxx00-171b2e?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-  <img alt="Currently building" src="https://img.shields.io/badge/Status-Building%20new%20products-16a6a2?style=for-the-badge" />
-</div>
+My portfolio is a 3D hall. You walk in, pull open a drawer and find a project inside. The scene above was recorded there.
 
----
+<p><a href="https://lucxx00.github.io/en/"><img src="assets/plates/hub.svg" height="44" alt="Enter the hub"></a>&nbsp;&nbsp;<a href="https://lucxx00.github.io/en/site/"><img src="assets/plates/site.svg" height="44" alt="Read the site"></a>&nbsp;&nbsp;<a href="mailto:lucxx000@gmail.com"><img src="assets/plates/mail.svg" height="44" alt="Write to me"></a></p>
 
-### ⚡ What I build
+## What I'm building
 
-- **Mobile products** — cross-platform app experiences, training workflows, and backend integrations.
-- **Developer tools** — Windows utilities, system tooling, and performance-focused software.
-- **Web platforms** — responsive products, APIs, deployment pipelines, and automation.
+<p align="center"><a href="https://lucxx00.github.io/en/projects/repryx/"><img src="assets/stands/repryx.svg" width="50%" align="top" alt="REPRYX, in development. A workout app, coming to iPhone and Android."></a><a href="https://lucxx00.github.io/en/projects/sitolab/"><img src="assets/stands/sitolab.svg" width="50%" align="top" alt="SitoLab, online. Websites and web services, made by Sergio and Luca."></a><a href="https://lucxx00.github.io/en/projects/arqen/"><img src="assets/stands/arqen.svg" width="50%" align="top" alt="ARQEN, in development. A personal assistant that runs on its user's own computer and asks before it acts."></a><a href="https://lucxx00.github.io/en/projects/turni/"><img src="assets/stands/turni.svg" width="50%" align="top" alt="Turni GPG, in development. A shift app for Italy's private security guards. It works offline too."></a><a href="https://lucxx00.github.io/en/projects/iosbridge/"><img src="assets/stands/iosbridge.svg" width="50%" align="top" alt="iOS Bridge MCP, in development. It lets an AI agent use a real iPhone plugged into the computer while you watch. Coming to GitHub."></a><a href="https://lucxx00.github.io/en/projects/devbridge/"><img src="assets/stands/devbridge.svg" width="50%" align="top" alt="DevBridge, being designed. Leave your work on one computer, pick it up on the other."></a></p>
 
-### 🚀 Selected work
+## Websites made for others
 
-| Project | Focus | Stage |
-| --- | --- | --- |
-| **REPRYX** | Fitness and coaching mobile app focused on intuitive UX and reliable training flows | In development |
-| **Innovatech Hub** | Windows tools for productivity, gaming performance, and system management | In development |
-| **SitoLab AI** | AI-assisted website creation platform and supporting infrastructure | In development |
-| **Web experiences** | Modern client websites, e-commerce, responsive interfaces, and integrations | Selected projects |
+<p align="center"><a href="https://iolandino.it"><img src="assets/stands/iolandino.svg" width="50%" align="top" alt="Iolandino, online. A website of photographs, stories and reflections."></a><a href="https://fshbarbershop.it"><img src="assets/stands/fsh.svg" width="50%" align="top" alt="FSH Barber Shop, online. A website for a barber shop in Latina, Italy."></a></p>
 
-> Some projects are private or not yet released. Public demos and technical case studies will be linked here when available.
+I also built a custom Shopify store for [EQ Lounge](https://eq-lounge.vercel.app), which is no longer online. Sergio and I made [Minù](https://minu-site-sigma.vercel.app) and [Sherasade](https://sherasade-latina.vercel.app) as SitoLab; neither was published. All three links open previews.
 
-### 🧰 Tech stack
+## A drawer for every day
 
-**Languages**
+<picture><source media="(max-width: 1011px)" srcset="assets/drawers-phone.svg"><img src="assets/drawers.svg" width="100%" alt="A wall of small drawers, one for each day of the last year. The days with work on GitHub are open and lit, and the visitor of the hall walks past them."></picture>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-172134?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-172134?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C%23](https://img.shields.io/badge/C%23-172134?style=flat-square&logo=csharp&logoColor=9B6AD4)
-![C++](https://img.shields.io/badge/C++-172134?style=flat-square&logo=cplusplus&logoColor=77B5FE)
-![Python](https://img.shields.io/badge/Python-172134?style=flat-square&logo=python&logoColor=FFD43B)
+An open drawer is a day I worked on GitHub. Most of my repositories are private, so many days do not show here. The wall is redrawn every night.
 
-**Apps & web**
+## Tools I use
 
-![React](https://img.shields.io/badge/React-172134?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-172134?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-172134?style=flat-square&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-172134?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-172134?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+<picture><source media="(max-width: 1011px)" srcset="assets/tools-phone.svg"><img src="assets/tools.svg" width="100%" alt="TypeScript, JavaScript, Python, C++, C#, Shopify Liquid, React, Next.js, React Native, Expo, Tailwind CSS, Three.js, Node.js, PostgreSQL, SQLite, Redis, Docker, Cloudflare, MCP, Ollama, Blender, Vite, Git and Linux."></picture>
 
-**Infrastructure & data**
+## Work with me
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172134?style=flat-square&logo=postgresql&logoColor=6F9BD1)
-![Redis](https://img.shields.io/badge/Redis-172134?style=flat-square&logo=redis&logoColor=FF5A55)
-![Docker](https://img.shields.io/badge/Docker-172134?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-172134?style=flat-square&logo=linux&logoColor=E5CE69)
-![Git](https://img.shields.io/badge/Git-172134?style=flat-square&logo=git&logoColor=F05032)
+Do you have a project in mind? Write to [lucxx000@gmail.com](mailto:lucxx000@gmail.com).
 
-### 🎯 Currently focused on
-
-```text
-> shipping polished products
-> improving UI/UX and performance
-> automating development & deployment
-> learning by building real things
-```
-
-### 📬 Connect
-
-Want to explore the work, share feedback, or collaborate? Find me on **[GitHub](https://github.com/Lucxx00)**.
-
-<sub>Built with care — not just another badge wall.</sub>
+Parli italiano? [Il sito è anche in italiano](https://lucxx00.github.io/sito/).
